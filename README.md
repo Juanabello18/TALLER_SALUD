@@ -18,7 +18,7 @@ Este repositorio contiene el notebook guía (`taller_salud.ipynb`), el diagrama 
 2. En la pantalla de bienvenida o en el panel de **Control de Código Fuente** (ícono de ramas en la barra lateral izquierda), selecciona **Clonar repositorio (Clone Repository)**.
 3. Pega la URL del repositorio:
    ```text
-   https://github.com
+   https://github.com/jaen121/taller-analitica-salud.git
    ```
 4. Elige una carpeta local en tu equipo (por ejemplo, en el *Escritorio* o *Documentos*) donde se guardará el proyecto.
 5. Cuando aparezca la notificación en la esquina inferior derecha, haz clic en **Abrir (Open)** para cargar la carpeta en el editor.
